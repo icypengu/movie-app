@@ -1,97 +1,100 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# MovieAppSample
 
-# Getting Started
+> **Built by Eric** - A passionate developer who loves creating clean, modern mobile applications with React Native. This project showcases best practices in mobile development, responsive design, and user experience.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+A modern React Native movie app with clean architecture, responsive design, and comprehensive error handling.
 
-## Step 1: Start Metro
+## 🎬 Features
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- **Movie Discovery**: Browse popular, now playing, and upcoming movies
+- **Search**: Real-time movie search with filtering
+- **Movie Details**: Complete movie info, cast, crew, and recommendations
+- **Watchlist**: Add/remove movies with persistent storage
+- **Responsive Design**: Adapts to all device sizes
+- **Dark/Light Theme**: Automatic theme switching
+- **Toast Notifications**: User-friendly error handling
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## 🛠 Tech Stack
 
-```sh
-# Using npm
-npm start
+- **React Native 0.81.0** + **TypeScript 5.8.3**
+- **React Query** - Server state management
+- **Zustand** - Client state management
+- **React Navigation 7.x** - Navigation
+- **Unistyles** - Responsive styling
+- **MMKV** - High-performance storage
+- **FlashList** - Optimized list rendering
 
-# OR using Yarn
-yarn start
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js >= 18
+- Bun (recommended) or npm
+- React Native CLI
+- iOS Simulator (macOS) or Android Emulator
+- TMDB API Key
+
+### Setup
+```bash
+# Clone and install
+git clone <repository-url>
+cd MovieAppSample
+bun install
+
+# Configure environment
+cp env.example .env
+# Add your TMDB_API_KEY to .env
+
+# Run
+bun start
+npx pod-install
+bun ios     # iOS
+bun android # Android
 ```
 
-## Step 2: Build and run your app
+## 📁 Structure
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+```
+src/
+├── components/     # UI components (business, layout, ui)
+├── hooks/         # Custom hooks (useMovies, useTheme, etc.)
+├── screens/       # Screen components (Home, Details, Watchlist)
+├── services/      # API services
+├── store/         # Zustand state management
+├── types/         # TypeScript types
+└── utils/         # Utilities (toast, sorting)
 ```
 
-### iOS
+## 🎨 Design
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+- **Responsive**: Compact (<375px), Standard (375-414px), Expanded (≥414px)
+- **Theme System**: Light/dark themes with design tokens
+- **Component Library**: Typography, buttons, cards, inputs, icons
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+## 🔧 API
 
-```sh
-bundle install
+- **TMDB API**: Movie data, search, details, recommendations
+- **Error Handling**: Toast notifications for network/API errors
+- **Caching**: React Query for offline support
+
+## 📱 Key Features
+
+- **Infinite Scrolling**: Smooth pagination
+- **Pull-to-Refresh**: Data refresh
+- **Search**: Real-time with debouncing
+- **Sorting**: Alphabetical, rating, release date
+- **Performance**: Optimized rendering and images
+
+## 🧪 Testing
+
+```bash
+bun test
+bun test --coverage
 ```
 
-Then, and every time you update your native dependencies, run:
+## 📄 License
 
-```sh
-bundle exec pod install
-```
+MIT License
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+---
 
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+**Built with React Native and modern web technologies**
